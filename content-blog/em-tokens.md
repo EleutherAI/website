@@ -18,7 +18,7 @@ Fine-tuning a model on narrowly bad advice makes it broadly misaligned. This is 
 
 * **A small share of tokens causes most of the EM.** If we leave the top 20% of reply tokens out of the loss, most EM goes away. Removing whole documents does much less.
 * **The effect is predictable.** On career advice, the summed influence of the masked tokens predicts how much EM changes.
-* **Scores partly transfer between models.** Scores from a small model also reduce EM in larger models and in other model families. But models disagree on some tokens. For two models that differ only in their pretraining seed, the same mask raised EM in one and lowered it in the other.
+* **Scores partly transfer between models.** Scores from a small model also reduce EM in larger models and in other model families. But models disagree on some tokens, and specially chosen masks can raise EM in one model and lower it in another.
 * **Confident words push toward misalignment.** Words that make advice absolute or certain (*just*, *all*, *completely*) score high. Hedges (*might*, *may*, *possibly*) score low.
 
 ## Introduction
