@@ -1,4 +1,5 @@
 ---
+tags: ["Open models", "Training"]
 title: "Yi-34B, Llama 2, and common practices in LLM training: a fact check of the New York Times"
 date: 2024-03-25T09:00:00
 description: "Setting the record straight regarding Yi-34B and Llama 2."

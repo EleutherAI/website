@@ -1,4 +1,5 @@
 ---
+tags: ["Reinforcement learning", "Tools"]
 title: "Minetester: A fully open RL environment built on Minetest"
 date: 2023-07-08T00:00:00Z
 lastmod: 2023-07-08T00:00:00Z

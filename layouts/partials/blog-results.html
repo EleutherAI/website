@@ -1,0 +1,10 @@
+{{- /* Search all published posts even when the unfiltered archive is paginated. */ -}}
+<section class="section" data-results hidden>
+  <div class="wrap">
+    <h2 role="status" aria-live="polite"></h2>
+    <div class="artifact-table blog-list" data-matches></div>
+    <template id="post-index">
+      {{ range . }}{{ partial "blog-row.html" . }}{{ end }}
+    </template>
+  </div>
+</section>

@@ -1,4 +1,5 @@
 ---
+tags: ["Evaluation", "Architecture"]
 title: "Downstream Evaluations of Rotary Position Embeddings"
 categories: ["Research Notes"]
 author: ["Leo Gao"]

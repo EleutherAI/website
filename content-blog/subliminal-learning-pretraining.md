@@ -1,4 +1,5 @@
 ---
+tags: ["Learning dynamics", "Training", "AI safety"]
 title: "Tracing Subliminal Learning Through Pretraining"
 categories: ["Research Notes"]
 author: ["Angela Tang", "Anand Vishesh", "Gonçalo Paulo"]

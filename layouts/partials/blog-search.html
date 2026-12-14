@@ -1,0 +1,12 @@
+<form role="search" class="blog-search" hidden>
+  <label>Search posts<input type="search" name="q" placeholder="Title, author, summary or tag" autocomplete="off"></label>
+  <label>Topic<select name="tag"><option value="">All topics</option></select></label>
+  <label>Sort by<select name="sort">
+    <option value="newest">Newest first</option>
+    <option value="oldest">Oldest first</option>
+    <option value="title">Title A–Z</option>
+    <option value="tag">Primary tag A–Z</option>
+  </select></label>
+  <button type="reset">Reset</button>
+</form>
+<script defer src="{{ "blog-search.js" | relURL }}"></script>

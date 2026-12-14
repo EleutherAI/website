@@ -1,4 +1,5 @@
 ---
+tags: ["Reinforcement learning", "Alignment", "Tools"]
 title: "RLHF and RLAIF in GPT-NeoX"
 categories: ["Release"]
 author: ["Dakota Mahan, Quentin Anthony, Louis Castricato, Nathan Lile, Stella Biderman"]

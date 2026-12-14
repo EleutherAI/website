@@ -1,4 +1,5 @@
 ---
+tags: ["Evaluation", "Scaling"]
 title: "On the Sizes of OpenAI API Models"
 categories: ["Research Notes"]
 author: ["Leo Gao"]

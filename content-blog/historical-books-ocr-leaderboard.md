@@ -1,4 +1,5 @@
 ---
+tags: ["Evaluation", "Datasets", "Open models"]
 title: "FineBooks: are open OCR models good enough to unlock historical knowledge?"
 date: 2026-08-10
 author: ["Sebastian Majstorovic", "Daniel van Strien"]

@@ -1,4 +1,5 @@
 ---
+tags: ["Learning dynamics", "Theory"]
 title: "Studying inductive biases of random networks via local volumes"
 date: 2025-06-12
 description: 

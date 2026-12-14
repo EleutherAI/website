@@ -1,0 +1,19 @@
+{{ define "main" }}
+{{ $posts := (where .Pages "Section" "blog").ByDate.Reverse }}
+<main>
+  <section class="hero blog-hero">
+    <div class="wrap">
+      <a class="back-link" href="{{ "/" | relURL }}">All posts</a>
+      <h1>{{ .Title }}</h1>
+      {{ partial "blog-subscribe.html" . }}
+      {{ partial "blog-search.html" . }}
+    </div>
+  </section>
+  {{ partial "blog-results.html" $posts }}
+  <section class="section" data-default>
+    <div class="wrap artifact-table blog-list">
+      {{ range $posts }}{{ partial "blog-row.html" . }}{{ end }}
+    </div>
+  </section>
+</main>
+{{ end }}

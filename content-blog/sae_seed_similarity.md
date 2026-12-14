@@ -1,4 +1,5 @@
 ---
+tags: ["Interpretability", "Autoencoders", "Learning dynamics"]
 title: "SAEs trained on the same data don’t learn the same features"
 date: 2024-12-12T16:00:00-00:00
 description: "Comparing feature overlap and interpretability across TopK sparse autoencoders trained with different random seeds."

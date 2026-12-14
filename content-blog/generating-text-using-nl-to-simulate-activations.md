@@ -1,4 +1,5 @@
 ---
+tags: ["Interpretability", "Autoencoders"]
 title: "Partially rewriting an LLM in natural language"
 date: 2024-11-10T16:00:00-00:00
 description: Using interpretations of SAE latents to simulate activations.

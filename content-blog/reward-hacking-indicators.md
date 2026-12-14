@@ -1,4 +1,5 @@
 ---
+tags: ["Alignment", "Reinforcement learning", "Reasoning"]
 title: "Early Indicators of Reward Hacking via Reasoning Interpolation"
 date: 2026-04-15T00:00:00-00:00
 description: "Using importance sampling with fine-tuned donor prefills to predict reward hacking emergence during training"

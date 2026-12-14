@@ -1,4 +1,5 @@
 ---
+tags: ["Community", "Reinforcement learning"]
 title: "The first New England RLHF Hackers Hackathon"
 categories: ["Research Notes"]
 author: ["Suraj Anand", "Stephen Casper", "Louis Castricato", "Arjun Khurana", "Alyssa Loo", "Shukai Ni", "Benjamin Spiegel", "Jiayu Zheng", "Yong Zheng-Xin"]

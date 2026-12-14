@@ -1,4 +1,5 @@
 ---
+tags: ["Interpretability", "Alignment"]
 title: "VINC-S: Closed-form Optionally-supervised Knowledge Elicitation with Paraphrase Invariance"
 date: 2024-05-23T00:00:00+07:00
 description: "Writing up results from a project from Spring 2023"

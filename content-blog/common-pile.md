@@ -1,4 +1,5 @@
 ---
+tags: ["Datasets", "Open science"]
 title: "The Common Pile v0.1"
 categories: ["Research Notes"]
 author: ["Stella Biderman, Sebastian Majstorovic, Aviya Skowron"]

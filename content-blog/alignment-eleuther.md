@@ -1,4 +1,5 @@
 ---
+tags: ["Alignment", "AI safety"]
 title: "Alignment Research @ EleutherAI"
 date: 2023-05-03T00:00:00Z
 lastmod: 2023-05-03T00:00:00Z

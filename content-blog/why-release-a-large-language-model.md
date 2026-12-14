@@ -1,4 +1,5 @@
 ---
+tags: ["Open science", "Open models"]
 title: "Why Release a Large Language Model?"
 date: 2021-06-02T23:30:00+02:00
 draft: False

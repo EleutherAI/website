@@ -1,4 +1,5 @@
 ---
+tags: ["AI safety", "Datasets", "Training"]
 title: "Pretraining Data Filtering for Open-Weight AI Safety"
 categories: ["Research Notes"]
 author: ["Kyle O'Brien, Stella Biderman, Aviya Skowron, Quentin Anthony"]

@@ -92,13 +92,26 @@ Files directly under `data/` and `data/projects/` are maintained by people. Ever
 | SOAR page | [`data/soar.yaml`](data/soar.yaml) | The page title and description are in `content/soar.md`. |
 | News post | [`content/news/`](content/news/) | Dated news posts can enter the homepage Latest feed. |
 | Manual homepage news item | [`data/home.yaml`](data/home.yaml) under `manual_news` | Give the item a title, URL, and date if it should participate in chronological sorting. |
-| Blog post | [`content-blog/`](content-blog/) | Add Markdown front matter with at least `title` and `date`. Write math as plain TeX inside `$…$` or `$$…$$`; MathJax loads automatically on pages that contain it. |
+| Blog post | [`content-blog/`](content-blog/) | Include `title`, `date` and a list of `tags` for each public post. Write math as plain TeX inside `$…$` or `$$…$$`; MathJax loads automatically on pages that contain it. |
 | General standalone page | [`content/`](content/) | Most ordinary Markdown pages use a template under `layouts/_default/`. |
 | Header and navigation | [`layouts/partials/header.html`](layouts/partials/header.html) | Shared by the main site and blog. |
 | Footer | [`layouts/partials/footer.html`](layouts/partials/footer.html) | Shared by the main site and blog. |
 | Shared styling | [`site-page.css`](site-page.css) | Page-specific styles are under `static/`, such as `research-library.css`. |
 | Logos and source images | [`assets/`](assets/) | Hugo mounts selected assets into the built sites. |
 | Directly served assets | [`static/`](static/) | Files retain their paths in the generated site. |
+
+### Blog topics, subscriptions and analytics
+
+Use the same spelling and case as existing topic links. Put the primary topic first
+for sorting. Each tag is searchable, filterable and links to a standalone page.
+
+```yaml
+tags: ["Interpretability", "Autoencoders", "Evaluation"]
+```
+
+Search uses every published post, including older pages. A separate blog feed at
+`/index.xml` powers RSS readers and email alerts. See [the blog guide](netlify/blog/README.md)
+to export per-post engagement counts and check the deployment.
 
 ### Directories that are not content sources
 

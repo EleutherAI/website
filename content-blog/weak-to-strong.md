@@ -1,4 +1,5 @@
 ---
+tags: ["Alignment", "Learning dynamics"]
 title: "Experiments in Weak-to-Strong Generalization"
 date: 2024-06-14T18:00:00+07:00
 description: "Writing up results from a recent project"

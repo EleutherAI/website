@@ -1,4 +1,5 @@
 ---
+tags: ["Alignment", "Reinforcement learning"]
 title: "Reward Hacking Research Update"
 date: 2025-10-07
 description: "Interim report on ongoing work on reward hacking"

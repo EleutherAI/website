@@ -1,4 +1,5 @@
 ---
+tags: ["AI governance", "Open science"]
 title: "EleutherAI's Thoughts on the EU AI Act"
 categories: ["Policy"]
 author: ["Aviya Skowron", "Stella Biderman"]

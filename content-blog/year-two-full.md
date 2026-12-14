@@ -1,4 +1,5 @@
 ---
+tags: ["Community", "Open science"]
 title: "EleutherAI Second Retrospective: The long version"
 date: 2023-03-26T22:00:00-00:00
 description: "What we've been up to for the past year-and-a-half at EleutherAI."

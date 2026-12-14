@@ -1,4 +1,5 @@
 ---
+tags: ["Interpretability", "Reinforcement learning"]
 title: "Exploratory Analysis of TRLX RLHF Transformers with TransformerLens"
 date: 2023-04-02T00:00:00Z
 lastmod: 2023-04-02T00:00:00Z
