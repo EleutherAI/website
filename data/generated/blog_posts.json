@@ -1,5 +1,10 @@
 [
   {
+    "title": "Which Tokens Lead to Emergent Misalignment?",
+    "date": "2026-12-14",
+    "url": "https://blog.eleuther.ai/em-tokens/"
+  },
+  {
     "title": "Tracing Subliminal Learning Through Pretraining",
     "date": "2026-10-25",
     "url": "https://blog.eleuther.ai/subliminal-learning-pretraining/"
