@@ -1,4 +1,5 @@
 ---
+tags: ["Theory", "AI safety"]
 title: "Research Update: Applications of Local Volume Measurement"
 date: 2025-06-23
 description: "Research update on applying local volume measurement to downstream tasks"

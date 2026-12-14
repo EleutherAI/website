@@ -1,4 +1,5 @@
 ---
+tags: ["Scaling", "Training"]
 title: "The Practitioner's Guide to the Maximal Update Parameterization"
 categories: ["Release"]
 author: ["Nolan Dey, Quentin Anthony, Joel Hestness"]

@@ -1,4 +1,5 @@
 ---
+tags: ["Open models", "Reasoning", "Training"]
 title: "Llemma: An Open Language Model For Mathematics"
 categories: ["Announcement"]
 author: ['Zhangir Azerbayev', 'Hailey Schoelkopf', 'Keiran Paster', 'Marco Dos Santos', 'Stephen McAleer', 'Albert Q. Jiang', 'Jia Deng', 'Stella Biderman', 'Sean Welleck']

@@ -1,4 +1,5 @@
 ---
+tags: ["Reasoning", "Alignment"]
 title: "A Preliminary Exploration into Factored Cognition with Language Models"
 categories: ["Research Notes"]
 author: ["Leo Gao", "Kyle McDonell", "Laria Reynolds", "Stella Biderman"]

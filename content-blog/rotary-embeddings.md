@@ -1,4 +1,5 @@
 ---
+tags: ["Architecture"]
 title: "Rotary Embeddings: A Relative Revolution"
 date: 2021-04-20T21:00:00-04:00
 draft: False

@@ -1,4 +1,5 @@
 ---
+tags: ["Community", "Reinforcement learning"]
 title: "The second New England RLHF Hackers Hackathon"
 categories: ["Research Notes"]
 author: ['Suraj Anand', 'Chase Blagden', 'Louis Castricato', 'Yeganeh Kordi', 'Francisco Piedrahíta-Vélez', 'Arjun Prakash', 'Logan Riggs', 'Benjamin Spiegel', 'Kevin A. Wang', 'Benjamin Wright', 'Yong Zheng-Xin', 'Max Zuo']

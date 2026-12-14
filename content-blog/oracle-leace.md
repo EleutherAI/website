@@ -1,4 +1,5 @@
 ---
+tags: ["Model editing", "Interpretability"]
 title: "Least-Squares Concept Erasure with Oracle Concept Labels"
 date: 2023-12-19T22:00:00-00:00
 description: "Achieving even more surgical edits than LEACE when we have concept labels at inference time."

@@ -1,4 +1,5 @@
 ---
+tags: ["Architecture", "Scaling"]
 title: "Extending the RoPE"
 date: 2023-11-13T22:00:00-00:00
 description: "How position interpolation, NTK-aware methods, and YaRN extend the context windows of language models using RoPE."

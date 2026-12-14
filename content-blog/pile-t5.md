@@ -1,4 +1,5 @@
 ---
+tags: ["Open models", "Training", "Datasets"]
 title: "Pile-T5"
 date: 2024-04-15T00:00:00+07:00
 description: "Trained T5 on the Pile"

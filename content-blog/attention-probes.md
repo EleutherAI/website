@@ -1,4 +1,5 @@
 ---
+tags: ["Interpretability"]
 title: "Attention Probes"
 date: 2025-08-01T15:00:00-00:00
 description: "Adding attention to linear probes"

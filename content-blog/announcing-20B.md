@@ -1,4 +1,5 @@
 ---
+tags: ["Open models", "Training"]
 title: "Announcing GPT-NeoX-20B"
 date: 2022-02-02T11:00:00-05:00
 lastmod: 2022-04-19T04:00:00Z

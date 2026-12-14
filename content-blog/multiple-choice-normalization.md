@@ -1,4 +1,5 @@
 ---
+tags: ["Evaluation"]
 title: "Multiple Choice Normalization in LM Evaluation"
 categories: ["Research Notes"]
 author: ["Leo Gao"]

@@ -1,0 +1,12 @@
+{{- $author := "EleutherAI" -}}
+{{- with .Params.author -}}
+  {{- if reflect.IsSlice . }}{{ $author = delimit . ", " }}{{ else }}{{ $author = . }}{{ end -}}
+{{- end -}}
+<article class="artifact-row" data-published="{{ .Date.Unix }}">
+  <div>
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p class="item-meta">{{ .Date.Format "Jan 2, 2006" }} · {{ $author }}</p>
+    <p>{{ with .Params.description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 220 }}{{ end }}</p>
+    {{ partial "blog-tags.html" . }}
+  </div>
+</article>

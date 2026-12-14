@@ -1,4 +1,5 @@
 ---
+tags: ["Architecture", "Training"]
 title: "Activation Function Ablation"
 categories: ["Research Notes"]
 author: ["Leo Gao"]

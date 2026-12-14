@@ -1,4 +1,5 @@
 ---
+tags: ["Community", "Open science"]
 title: "What A Long, Strange Trip It's Been: EleutherAI One Year Retrospective"
 date: 2021-07-07T20:00:00-04:00
 description: "A look back at the first year of EleutherAI."

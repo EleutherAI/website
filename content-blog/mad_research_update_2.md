@@ -1,4 +1,5 @@
 ---
+tags: ["AI safety", "Interpretability"]
 title: "Mechanistic Anomaly Detection Research Update 2"
 date: 2024-10-14T15:39:43+10:00
 description: "Interim report on ongoing work on mechanistic anomaly detection"

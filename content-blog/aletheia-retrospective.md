@@ -1,4 +1,5 @@
 ---
+tags: ["AI safety", "Interpretability", "Evaluation"]
 title: "What We Learned Trying to Catch AI Liars: An Aletheia's Quest Retrospective"
 date: 2026-08-25T12:35:00-04:00
 author: ["Giuseppe Birardi", "Alexander Reinthal", "Gonçalo Paulo", "Stella Biderman"]

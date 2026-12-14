@@ -1,4 +1,5 @@
 ---
+tags: ["Interpretability", "Architecture"]
 title: "Product Key Memory Sparse Coders"
 date: 2025-05-30T22:00:00-00:00
 description: "Using Product Key Memories to encode sparse coder features"

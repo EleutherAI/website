@@ -1,4 +1,5 @@
 ---
+tags: ["Model editing", "Interpretability"]
 title: "Diff-in-Means Concept Editing is Worst-Case Optimal"
 date: 2023-12-11T22:00:00-00:00
 description: "Explaining a result by Sam Marks and Max Tegmark"

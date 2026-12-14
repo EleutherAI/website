@@ -14,10 +14,12 @@
           <span>{{ .Date.Format "Jan 2, 2006" }}</span>
           <span>{{ $author }}</span>
         </div>
+        {{ partial "blog-tags.html" . }}
       </header>
-      <div class="article-body">
+      <div class="article-body" data-post-body>
         {{ .Content }}
       </div>
+      {{ partial "blog-subscribe.html" . }}
     </div>
   </article>
 </main>

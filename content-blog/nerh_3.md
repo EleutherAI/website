@@ -1,4 +1,5 @@
 ---
+tags: ["Community", "Reinforcement learning"]
 title: "The third New England RLHF Hackers Hackathon"
 categories: ["Research Notes"]
 author: ['Will Beddow', 'Matthew Bernstein', 'Chase Blagden', 'Louis Castricato', 'Jacob Makar-Limanov', 'Arjun Prakash', 'Sid Verma']

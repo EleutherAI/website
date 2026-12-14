@@ -2,7 +2,11 @@ baseURL = "https://blog.eleuther.ai/"
 languageCode = "en-us"
 title = "EleutherAI Blog"
 enableRobotsTXT = true
-disableKinds = ["RSS"]
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
 
 [security.funcs]
   getenv = ['^(BLOG|MAIN)_BASE_URL$']
@@ -73,3 +77,9 @@ disableKinds = ["RSS"]
   [[module.mounts]]
     source = "blog-static"
     target = "static"
+  [[module.mounts]]
+    source = "layouts/blog/feed.xml"
+    target = "layouts/home.rss.xml"
+  [[module.mounts]]
+    source = "layouts/blog/tagged.html"
+    target = "layouts/tags/term.html"

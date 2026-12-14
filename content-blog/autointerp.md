@@ -1,4 +1,5 @@
 ---
+tags: ["Interpretability", "Autoencoders"]
 title: "Open Source Automated Interpretability for Sparse Autoencoder Features"
 date: 2024-07-30T22:00:00-00:00
 description: "Building and evaluating an open-source pipeline for auto-interpretability"

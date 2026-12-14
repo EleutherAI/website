@@ -1,0 +1,8 @@
+{{- $post := . -}}
+{{- with .GetTerms "tags" }}
+<ul class="blog-topics" aria-label="Topics">
+  {{- range $index, $term := . }}
+  <li><a href="{{ $term.RelPermalink }}" data-topic="{{ index $post.Params.tags $index }}">{{ index $post.Params.tags $index }}</a></li>
+  {{- end }}
+</ul>
+{{- end }}

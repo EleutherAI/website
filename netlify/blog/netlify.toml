@@ -1,7 +1,9 @@
 [build]
-  command = "python3 -m pip install -r requirements-test.txt && make build-blog-production"
+  command = "python3 -m pip install -r requirements-test.txt && make build-blog-production && npm ci --prefix netlify/blog --omit=dev --ignore-scripts && node netlify/blog/prepare.mjs public-blog"
+  functions = "netlify/blog/functions"
   publish = "/public-blog"
 
 [build.environment]
+  NODE_VERSION = "22"
   HUGO_VERSION = "0.158.0"
   PYTHON_VERSION = "3.12"

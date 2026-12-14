@@ -1,4 +1,5 @@
 ---
+tags: ["Community", "Open science"]
 title: "The View from 30,000 Feet: Preface to the Second EleutherAI Retrospective"
 date: 2023-03-02T07:00:00Z
 description: "(Some of) what we've been up to for the past year-and-a-half at EleutherAI."

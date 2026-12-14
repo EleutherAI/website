@@ -1,4 +1,5 @@
 ---
+tags: ["AI governance", "Open science"]
 title: "How the Foundation Model Transparency Index Distorts Transparency"
 categories: ["Policy"]
 author: ["Nathan Lambert", "SE Gyges", "Stella Biderman", "Aviya Skowron"]

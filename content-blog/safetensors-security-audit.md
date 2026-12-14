@@ -1,4 +1,5 @@
 ---
+tags: ["Tools", "Open science"]
 title: "🐶Safetensors audited as really safe and becoming the default"
 date: 2023-05-23T1:00:00+00:00
 draft: False

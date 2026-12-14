@@ -1,4 +1,5 @@
 ---
+tags: ["Community"]
 title: "Contributor Spotlight: Mohammad Aflah Khan"
 categories: ["Contributor Spotlight"]
 author: ["Mohammad Aflah Khan"]

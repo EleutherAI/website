@@ -3,14 +3,17 @@
 {{ $posts = $posts.ByDate.Reverse }}
 {{ $pager := .Paginate (after 3 $posts) 15 }}
 <main>
-  <section class="hero">
+  <section class="hero blog-hero">
     <div class="wrap">
       <h1>EleutherAI's Research Blog</h1>
+      {{ partial "blog-subscribe.html" . }}
+      {{ partial "blog-search.html" . }}
     </div>
   </section>
 
+  {{ partial "blog-results.html" $posts }}
   {{ if eq $pager.PageNumber 1 }}
-  <section class="section">
+  <section class="section" data-default>
     <div class="wrap">
       <div class="section-head section-head-single">
         <div><h2>Latest Posts</h2></div>
@@ -21,6 +24,7 @@
             <h3>{{ .Title }}</h3>
             <p class="item-meta">{{ .Date.Format "Jan 2, 2006" }}</p>
             <p>{{ with .Params.description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 220 }}{{ end }}</p>
+            {{ partial "blog-tags.html" . }}
             <a class="link" href="{{ .RelPermalink }}">Read post →</a>
           </article>
         {{ end }}
@@ -29,25 +33,13 @@
   </section>
   {{ end }}
 
-  <section class="section">
+  <section class="section" data-default>
     <div class="wrap">
       <div class="section-head section-head-single">
         <div><h2>Previous Posts</h2></div>
       </div>
       <div class="artifact-table blog-list">
-        {{ range $pager.Pages }}
-          {{ $author := "EleutherAI" }}
-          {{ with .Params.author }}
-            {{ if reflect.IsSlice . }}{{ $author = delimit . ", " }}{{ else }}{{ $author = . }}{{ end }}
-          {{ end }}
-          <article class="artifact-row">
-            <div>
-              <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-              <p class="item-meta">{{ .Date.Format "Jan 2, 2006" }} · {{ $author }}</p>
-              <p>{{ with .Params.description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 220 }}{{ end }}</p>
-            </div>
-          </article>
-        {{ end }}
+        {{ range $pager.Pages }}{{ partial "blog-row.html" . }}{{ end }}
       </div>
       <nav class="blog-pagination" aria-label="Blog pagination">
         {{ if $pager.HasPrev }}<a class="link" href="{{ $pager.Prev.URL }}">Newer posts</a>{{ end }}

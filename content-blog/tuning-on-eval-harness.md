@@ -1,4 +1,5 @@
 ---
+tags: ["Evaluation", "Training"]
 title: "Finetuning Models on Downstream Tasks"
 categories: ["Research Notes"]
 author: ["Leo Gao"]
