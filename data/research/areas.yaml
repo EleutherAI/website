@@ -123,9 +123,9 @@ areas:
       - name: "Mitigating Emergent Misalignment with Data Attribution"
         url: "https://openreview.net/forum?id=gN7pWmjiQW"
         text: "Tracing emergent misalignment back to the fine-tuning data responsible for it."
-      - name: "A Safe Harbor for AI Evaluation and Red Teaming"
-        url: "https://arxiv.org/abs/2403.04893"
-        text: "Legal and technical protections for independent safety evaluation."
+      - name: "The Unequal Influence of Bad Advice"
+        url: "https://arxiv.org/abs/2609.37914"
+        text: "Using training data attribution to find and modulate the data that drives emergent misalignment."
 
   - key: "evaluation"
     slug: "evaluation"

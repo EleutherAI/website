@@ -499,18 +499,6 @@
       "sort_date": "2026-07-11"
     },
     {
-      "title": "Who Evaluates AI's Social Impacts? Mapping Coverage and Gaps in First and Third Party Evaluations",
-      "url": "https://arxiv.org/abs/2511.05613",
-      "summary": "",
-      "date": "2026",
-      "year": "2026",
-      "venue": "ICML",
-      "authors": "Reuel, Ghosh, Chim, and 32 others",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2026-07-08"
-    },
-    {
       "title": "Token Entanglement in Subliminal Learning",
       "url": "https://openreview.net/forum?id=auKgpBRzIW",
       "summary": "",
@@ -533,42 +521,6 @@
       "marker": "",
       "superlatives": [],
       "sort_date": "2025-12-07"
-    },
-    {
-      "title": "More of the Same: Persistent Representational Harms Under Increased Representation",
-      "url": "https://arxiv.org/abs/2503.00333",
-      "summary": "",
-      "date": "2025",
-      "year": "2025",
-      "venue": "NeurIPS",
-      "authors": "Mickel, De-Arteaga, Liu, and Tian",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2025-12-02"
-    },
-    {
-      "title": "Persona-Vector Routing: A Lightweight, Interpretable Guardrail for Mitigating LLM Hallucinations",
-      "url": "https://neurips.cc/virtual/2025/129955",
-      "summary": "",
-      "date": "2025",
-      "year": "2025",
-      "venue": "Workshop on LLM Persona Modeling @ NeurIPS",
-      "authors": "Imran and Chatterjee",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2025-12-01"
-    },
-    {
-      "title": "Video Deepfake Abuse: How Company Choices Predictably Shape Misuse Patterns",
-      "url": "https://arxiv.org/abs/2512.11815",
-      "summary": "",
-      "date": "2025",
-      "year": "2025",
-      "venue": "arXiv",
-      "authors": "Kamachee, Casper, Ding, Yew, Reuel, Biderman, and Hadfield-Menell",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2025-11-25"
     },
     {
       "title": "CCS-Lib: A Python Package to Elicit Latent Knowledge from LLMs",
@@ -595,30 +547,6 @@
       "sort_date": "2025-07-19"
     },
     {
-      "title": "A Different Approach to AI Safety: Proceedings from the Columbia Convening on Openness in Artificial Intelligence and AI Safety",
-      "url": "https://arxiv.org/abs/2506.22183",
-      "summary": "",
-      "date": "2025",
-      "year": "2025",
-      "venue": "Columbia Convening on AI Openness and Safety",
-      "authors": "François, Péran, Bdeir, Dziri, and Hawkins, and 15 others",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2025-06-27"
-    },
-    {
-      "title": "Composable Interventions for Language Models",
-      "url": "https://arxiv.org/abs/2407.06483",
-      "summary": "",
-      "date": "2025",
-      "year": "2025",
-      "venue": "ICLR",
-      "authors": "Kolbeinsson, O'Brien, Huang, Gao, Liu, and 6 others",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2025-04-24"
-    },
-    {
       "title": "Mechanistic Anomaly Detection for \"Quirky\" Language Models",
       "url": "https://arxiv.org/abs/2504.08812",
       "summary": "",
@@ -629,32 +557,6 @@
       "marker": "",
       "superlatives": [],
       "sort_date": "2025-04-09"
-    },
-    {
-      "title": "The Foundation Model Development Cheatsheet: A Review of Responsible AI Tools & Resources",
-      "url": "https://arxiv.org/abs/2406.16746",
-      "summary": "",
-      "date": "2024",
-      "year": "2024",
-      "venue": "TMLR",
-      "authors": "Longpre, Biderman, Albalak, Schoelkopf, McDuff, and 18 others",
-      "marker": "",
-      "superlatives": [
-        "Survey Certification"
-      ],
-      "sort_date": "2024-12-07"
-    },
-    {
-      "title": "Refusal in LLMs is an Affine Function",
-      "url": "https://arxiv.org/abs/2411.09003",
-      "summary": "",
-      "date": "2024",
-      "year": "2024",
-      "venue": "arXiv",
-      "authors": "Marshall, Scherlis, and Belrose",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2024-11-13"
     },
     {
       "title": "Balancing Label Quantity and Quality for Scalable Elicitation",
@@ -679,32 +581,6 @@
       "marker": "",
       "superlatives": [],
       "sort_date": "2024-10-07"
-    },
-    {
-      "title": "Social Choice Should Guide AI Alignment: On Dealing with Diverse Human Feedback",
-      "url": "https://arxiv.org/abs/2404.10271",
-      "summary": "",
-      "date": "2024",
-      "year": "2024",
-      "venue": "ICML Position Paper Track",
-      "authors": "Conitzer, Freedman, Heitzig, Holliday, Jacobs, and 7 others",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2024-07-23"
-    },
-    {
-      "title": "A Safe Harbor for AI Evaluation and Red Teaming",
-      "url": "https://arxiv.org/abs/2403.04893",
-      "summary": "",
-      "date": "2024",
-      "year": "2024",
-      "venue": "ICML Position Paper Track",
-      "authors": "Longpre, Kapoor, Klyman, Ramaswami, Bommasani, and 18 others",
-      "marker": "oral",
-      "superlatives": [
-        "Oral at ICML"
-      ],
-      "sort_date": "2024-07-23"
     },
     {
       "title": "Suppressing Pink Elephants with Direct Principle Feedback",
@@ -733,18 +609,6 @@
       "sort_date": "2023-12-16"
     },
     {
-      "title": "LEACE: Perfect linear concept erasure in closed form",
-      "url": "https://arxiv.org/abs/2306.03819",
-      "summary": "",
-      "date": "2023",
-      "year": "2023",
-      "venue": "NeurIPS",
-      "authors": "Belrose, Schneider-Joseph, Ravfogel, Cotterell, Raff, and Biderman",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2023-12-10"
-    },
-    {
       "title": "Emergent and Predictable Memorization in Large Language Models",
       "url": "https://arxiv.org/abs/2304.11158",
       "summary": "",
@@ -757,42 +621,6 @@
       "sort_date": "2023-12-10"
     },
     {
-      "title": "trlX: A Framework for Large Scale Reinforcement Learning from Human Feedback",
-      "url": "https://aclanthology.org/2023.emnlp-main.530/",
-      "summary": "",
-      "date": "2023",
-      "year": "2023",
-      "venue": "EMNLP",
-      "authors": "Havrilla, Zhuravinskyi, Phung, Tiwari, Tow, Biderman, Anthony, and Castricato",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2023-12-06"
-    },
-    {
-      "title": "Representation Engineering: A Top-Down Approach to AI Transparency",
-      "url": "https://arxiv.org/abs/2310.01405",
-      "summary": "",
-      "date": "2023",
-      "year": "2023",
-      "venue": "arXiv",
-      "authors": "Zou, Phan, Chen, Campbell, Guo, Ren, and 15 others",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2023-10-02"
-    },
-    {
-      "title": "Evaluating the Social Impact of Generative AI Systems in Systems and Society",
-      "url": "https://arxiv.org/abs/2306.05949",
-      "summary": "",
-      "date": "2023",
-      "year": "2023",
-      "venue": "arXiv",
-      "authors": "Solaiman, Talat, Agnew, Ahmad, Baker, and 26 others",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2023-06-09"
-    },
-    {
       "title": "Role-Play with Large Language Models",
       "url": "https://arxiv.org/abs/2305.16367",
       "summary": "",
@@ -803,30 +631,6 @@
       "marker": "",
       "superlatives": [],
       "sort_date": "2023-05-25"
-    },
-    {
-      "title": "You reap what you sow: On the Challenges of Bias Evaluation Under Multilingual Settings",
-      "url": "https://aclanthology.org/2022.bigscience-1.3/",
-      "summary": "",
-      "date": "2022",
-      "year": "2022",
-      "venue": "Workshop on Challenges & Perspectives in Creating Large Language Models @ ACL",
-      "authors": "Talat, Névéol, Biderman, Clinciu, Dey, and 11 others",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2022-05-28"
-    },
-    {
-      "title": "The Hard Problem of Aligning AI to Human Values",
-      "url": "https://arxiv.org/abs/2105.09060",
-      "summary": "",
-      "date": "2021",
-      "year": "2021",
-      "venue": "The State of AI Ethics Report, Volume 4",
-      "authors": "Leahy and Biderman",
-      "marker": "",
-      "superlatives": [],
-      "sort_date": "2021-04-27"
     }
   ],
   "evaluation": [
