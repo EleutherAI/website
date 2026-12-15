@@ -11,8 +11,12 @@ teams:
     research_areas: ["open_models", "evaluation", "multilingual", "ai4science"]
   - key: "interpretability"
     name: "Interpretability Team"
-    text: "Interpretability methods, training dynamics, data attribution, open-weight safety, and behavioral safety."
-    research_areas: ["interpretability", "open_weight_safety", "behavioral_safety"]
+    text: "Interpretability methods, training dynamics, data attribution, and open-weight safety."
+    research_areas: ["interpretability", "open_weight_safety"]
+  - key: "behavioral_safety"
+    name: "Behavioral Safety Team"
+    text: "Predicting the behavioral outcomes of post-training, including deception, sycophancy, evaluation awareness, and sandbagging."
+    research_areas: ["behavioral_safety"]
   - key: "policy"
     name: "Policy"
     text: "Data governance and licensing, and EleutherAI's engagement with AI policy."
@@ -58,6 +62,13 @@ staff:
     scholar_url: "https://scholar.google.com/citations?user=bO7H0DAAAAAJ"
     website_url: "https://www.stellabiderman.ai/"
     github_url: "https://github.com/StellaAthena"
+  - name: "Sid Black"
+    team: "behavioral_safety"
+    sort_name: "Black, Sid"
+    title: "Head of Safety Research"
+    image: "/assets/staff/default.svg"
+    scholar_url: "https://scholar.google.com/citations?user=ckPrWskAAAAJ"
+    github_url: "https://github.com/sdtblck"
   - name: "David Johnston"
     team: "interpretability"
     sort_name: "Johnston, David"

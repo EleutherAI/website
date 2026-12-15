@@ -93,7 +93,7 @@ areas:
     slug: "behavioral-safety"
     title: "Behavioral Safety"
     featured: true
-    team: "interpretability"
+    team: "behavioral_safety"
     accent: "coral"
     sheet_areas: ["Behavioral Safety"]
     summary: "When a model's answer reflects what it knows, and when it reflects what it has learned is safe or rewarded to say."
