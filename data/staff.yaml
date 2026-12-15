@@ -70,7 +70,7 @@ staff:
     scholar_url: "https://scholar.google.com/citations?user=ckPrWskAAAAJ"
     github_url: "https://github.com/sdtblck"
   - name: "David Johnston"
-    team: "interpretability"
+    team: "behavioral_safety"
     sort_name: "Johnston, David"
     title: "Member of Technical Staff"
     image: "/assets/staff/david-johnston.webp"
