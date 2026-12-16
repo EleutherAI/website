@@ -93,7 +93,7 @@ areas:
     slug: "behavioral-safety"
     title: "Behavioral Safety"
     featured: true
-    team: "behavioral_safety"
+    team: "safety"
     accent: "coral"
     sheet_areas: ["Behavioral Safety"]
     summary: "Building the ability to predict misaligned behavior before training is run, as frontier labs hand AI research and development to AI agents."
