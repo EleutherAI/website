@@ -580,7 +580,6 @@
     "status": "Accepted",
     "areas": [
       "Evaluation",
-      "Behavioral Safety",
       "AI Governance & Societal Impacts"
     ],
     "lead_org": "",
@@ -1057,7 +1056,6 @@
     "status": "Accepted",
     "areas": [
       "Evaluation",
-      "Behavioral Safety",
       "AI Governance & Societal Impacts"
     ],
     "lead_org": "",
@@ -1099,8 +1097,7 @@
     "kind": "workshop",
     "status": "Accepted",
     "areas": [
-      "Model Internals",
-      "Behavioral Safety"
+      "Model Internals"
     ],
     "lead_org": "",
     "contact": "",
@@ -1122,7 +1119,6 @@
     "areas": [
       "Multimodal",
       "Open-Weight Safety",
-      "Behavioral Safety",
       "AI Governance & Societal Impacts"
     ],
     "lead_org": "",
@@ -1442,7 +1438,6 @@
     "status": "Accepted",
     "areas": [
       "Open-Weight Safety",
-      "Behavioral Safety",
       "AI Governance & Societal Impacts"
     ],
     "lead_org": "",
@@ -1569,8 +1564,7 @@
     "kind": "conference",
     "status": "Accepted",
     "areas": [
-      "Open-Weight Safety",
-      "Behavioral Safety"
+      "Open-Weight Safety"
     ],
     "lead_org": "",
     "contact": "",
@@ -2011,7 +2005,6 @@
     "status": "Accepted",
     "areas": [
       "Evaluation",
-      "Behavioral Safety",
       "AI Governance & Societal Impacts"
     ],
     "lead_org": "",
@@ -2118,8 +2111,7 @@
     "kind": "arxiv",
     "status": "Preprint",
     "areas": [
-      "Model Internals",
-      "Behavioral Safety"
+      "Model Internals"
     ],
     "lead_org": "",
     "contact": "",
@@ -2387,7 +2379,6 @@
     "kind": "conference",
     "status": "Accepted",
     "areas": [
-      "Behavioral Safety",
       "AI Governance & Societal Impacts"
     ],
     "lead_org": "",
@@ -2494,7 +2485,6 @@
     "status": "Accepted",
     "areas": [
       "Evaluation",
-      "Behavioral Safety",
       "AI Governance & Societal Impacts"
     ],
     "lead_org": "",
@@ -3125,8 +3115,7 @@
     "kind": "conference",
     "status": "Accepted",
     "areas": [
-      "Model Internals",
-      "Behavioral Safety"
+      "Model Internals"
     ],
     "lead_org": "",
     "contact": "",
@@ -3188,8 +3177,7 @@
     "kind": "conference",
     "status": "Accepted",
     "areas": [
-      "Training Models",
-      "Behavioral Safety"
+      "Training Models"
     ],
     "lead_org": "",
     "contact": "",
@@ -3314,8 +3302,7 @@
     "kind": "arxiv",
     "status": "Preprint",
     "areas": [
-      "Model Internals",
-      "Behavioral Safety"
+      "Model Internals"
     ],
     "lead_org": "",
     "contact": "",
@@ -3567,7 +3554,6 @@
     "status": "Preprint",
     "areas": [
       "Evaluation",
-      "Behavioral Safety",
       "AI Governance & Societal Impacts"
     ],
     "lead_org": "",
@@ -4011,7 +3997,6 @@
     "status": "Accepted",
     "areas": [
       "Evaluation",
-      "Behavioral Safety",
       "Multilingual"
     ],
     "lead_org": "",
@@ -4236,7 +4221,6 @@
     "kind": "conference",
     "status": "Accepted",
     "areas": [
-      "Behavioral Safety",
       "AI Governance & Societal Impacts"
     ],
     "lead_org": "",
