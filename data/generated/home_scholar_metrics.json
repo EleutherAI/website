@@ -1,12 +1,12 @@
 {
   "metrics": [
     {
-      "value": "65,000",
+      "value": "71,000",
       "label": "Citations",
       "url": "https://scholar.google.com/citations?user=to2WKckAAAAJ&hl=en"
     }
   ],
-  "citations": 65864,
-  "rounded_citations": 65000,
+  "citations": 71750,
+  "rounded_citations": 71000,
   "source_url": "https://scholar.google.com/citations?user=to2WKckAAAAJ&hl=en"
 }
